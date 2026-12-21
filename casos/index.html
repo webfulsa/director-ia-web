@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="color-scheme" content="dark" />
+<title>Casos reales | Directoria — 17 sistemas de IA funcionando</title>
+<meta name="description" content="Lo que ya funciona con Director IA: análisis de licitaciones del Estado, agentes de WhatsApp, una agencia de marketing con IA, webs rápidas para pymes y herramientas propias. Con números reales." />
+<link rel="canonical" href="https://www.directoria.pe/casos/" />
+<meta name="application-name" content="Directoria" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.directoria.pe/casos/" />
+<meta property="og:title" content="Casos reales | Directoria — 17 sistemas de IA funcionando" />
+<meta property="og:description" content="Licitaciones del Estado, agentes de WhatsApp, marketing con IA, webs para pymes y herramientas propias. Lo que ya funciona, con números reales." />
+<meta property="og:site_name" content="Directoria" />
+<meta property="og:locale" content="es_PE" />
+<meta property="og:image" content="https://directoria.pe/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Casos reales | Directoria — 17 sistemas de IA funcionando" />
+<meta name="twitter:description" content="Licitaciones del Estado, agentes de WhatsApp, marketing con IA, webs para pymes y herramientas propias." />
+<meta name="twitter:image" content="https://directoria.pe/assets/og-image.png" />
+<link rel="icon" href="/favicon.ico" sizes="32x32" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+<meta name="theme-color" content="#0A1120" />
+<link rel="alternate" type="text/markdown" href="https://www.directoria.pe/casos/index.md" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.directoria.pe/casos/#pagina",
+      "url": "https://www.directoria.pe/casos/",
+      "name": "Casos reales de Director IA",
+      "description": "Sistemas de IA construidos y funcionando: licitaciones del Estado, ventas y atención por WhatsApp, marketing con IA, web y visibilidad, y herramientas propias.",
+      "inLanguage": "es-PE",
+      "isPartOf": { "@id": "https://www.directoria.pe/#web" },
+      "about": { "@id": "https://www.directoria.pe/#organizacion" },
+      "breadcrumb": { "@id": "https://www.directoria.pe/casos/#migas" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.directoria.pe/casos/#migas",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.directoria.pe/" },
+        { "@type": "ListItem", "position": 2, "name": "Casos reales", "item": "https://www.directoria.pe/casos/" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A1120;
+    --bg-elevated: #111A2E;
+    --ink: #F2EEE3;
+    --ink-secondary: #C7C1B2;
+    --muted: #8B96B8;
+    --accent: #6E93FF;
+    --accent-ink: #08101F;
+    --accent-glow: rgba(110,147,255,0.35);
+    --border: rgba(242,238,227,0.12);
+    --mark-bg: #0A0A0A;
+    --mark-fg: #F5F1E8;
+
+    --font-display: 'Outfit', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+    --container: 1120px;
+    --radius: 10px;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  img, svg { max-width: 100%; display: block; }
+
+  .wrap {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 clamp(1.25rem, 4vw, 2rem);
+  }
+
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  h1, h2, h3 { font-family: var(--font-display); margin: 0; text-wrap: balance; }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    margin: 0 0 1rem;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease;
+  }
+  header.scrolled { border-bottom-color: var(--border); }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem clamp(1.25rem, 4vw, 2rem);
+    max-width: var(--container);
+    margin: 0 auto;
+  }
+
+  .brand { display: flex; align-items: center; gap: 0.65rem; text-decoration: none; }
+
+  .mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 7px;
+    background: var(--mark-bg);
+    color: var(--mark-fg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    font-size: 1.1rem;
+    flex: none;
+    border: 1px solid var(--border);
+  }
+
+  .wordmark { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+  .wordmark .ia { color: var(--accent); }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-links a {
+    text-decoration: none;
+    font-size: 0.9375rem;
+    color: var(--ink-secondary);
+    transition: color 0.2s ease;
+  }
+  .nav-links a:hover { color: var(--ink); }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  @media (max-width: 780px) {
+    .nav-links { display: none; }
+  }
+
+  .hero-grid {
+    display: grid;
+    gap: clamp(2.5rem, 6vw, 4rem);
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+  }
+  @media (max-width: 800px) {
+    .hero-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.4rem;
+    border-radius: 8px;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+    box-shadow: 0 0 0 0 var(--accent-glow);
+  }
+  .btn-primary:hover { box-shadow: 0 6px 24px -4px var(--accent-glow); transform: translateY(-1px); }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--border);
+  }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    padding: clamp(4rem, 10vw, 7rem) 0 clamp(3rem, 8vw, 5rem);
+    display: grid;
+    gap: clamp(2.5rem, 6vw, 4rem);
+  }
+
+  .hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero .lede {
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    color: var(--ink-secondary);
+    max-width: 42ch;
+    margin: 0 0 2rem;
+  }
+
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+
+  .terminal {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 20px 60px -20px rgba(0,0,0,0.25);
+  }
+
+  .terminal-bar {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.7rem 0.9rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .terminal-bar span {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.5;
+  }
+  .terminal-bar .label {
+    margin-left: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+    width: auto;
+    height: auto;
+    border-radius: 0;
+    background: none;
+    opacity: 1;
+  }
+
+  .terminal-body {
+    padding: 1.4rem 1.4rem 1.6rem;
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    line-height: 1.9;
+    min-height: 168px;
+  }
+  .terminal-body .prompt { color: var(--accent); }
+  .terminal-body .out { color: var(--ink-secondary); display: block; }
+  .terminal-body .ok { color: var(--accent); }
+  .cursor {
+    display: inline-block;
+    width: 0.5em;
+    height: 1em;
+    background: var(--accent);
+    vertical-align: text-bottom;
+    animation: blink 1s steps(1) infinite;
+  }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* ---------- Sections ---------- */
+  section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  section + section { border-top: 1px solid var(--border); }
+
+  .section-head { max-width: 62ch; margin-bottom: clamp(2rem, 5vw, 3rem); }
+  .section-head h2 {
+    font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------- Services ---------- */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  @media (max-width: 700px) { .services-grid { grid-template-columns: 1fr; } }
+
+  .service {
+    background: var(--bg);
+    padding: 2rem;
+  }
+  .service code {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--accent);
+    margin-bottom: 0.9rem;
+  }
+  .service h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.5rem; }
+  .service p { color: var(--ink-secondary); margin: 0; font-size: 0.95rem; }
+
+  /* ---------- Case study ---------- */
+  .case {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: clamp(1.75rem, 5vw, 3rem);
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 800px) { .case { grid-template-columns: 1fr 1fr; align-items: center; } }
+
+  .case + .case { margin-top: 1.5rem; }
+
+  .case h3 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.75rem; }
+  .case p { color: var(--ink-secondary); margin: 0; }
+  .case p + p { margin-top: 0.9rem; }
+
+  .case-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.3rem 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .case-tag::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex: none;
+  }
+
+  .case-note {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    line-height: 1.7;
+    color: var(--muted);
+    margin-top: 1.35rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--border);
+  }
+
+  .case-flow {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .case-flow .step {
+    display: flex;
+    gap: 0.75rem;
+    align-items: baseline;
+    padding: 0.75rem 1rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .case-flow .step b { color: var(--accent); }
+
+  /* ---------- About ---------- */
+  .about { display: grid; gap: 2.5rem; grid-template-columns: 1fr; }
+  @media (min-width: 800px) { .about { grid-template-columns: 1fr 1.3fr; } }
+  .about-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+  }
+  .about-card .mark { width: 44px; height: 44px; font-size: 1.4rem; margin-bottom: 1rem; }
+  .about-card p { color: var(--ink-secondary); font-size: 0.9rem; margin: 0.35rem 0; }
+  .about-copy p { color: var(--ink-secondary); font-size: 1.05rem; }
+  .about-copy p + p { margin-top: 1rem; }
+
+  /* ---------- Contact ---------- */
+  .contact-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: 1fr;
+  }
+  @media (min-width: 800px) { .contact-grid { grid-template-columns: 1.1fr 1fr; } }
+
+  .contact-primary {
+    background: var(--mark-bg);
+    color: var(--mark-fg);
+    border-radius: var(--radius);
+    padding: clamp(2rem, 5vw, 2.75rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.25rem;
+  }
+  .contact-primary h3 { font-size: 1.5rem; font-weight: 700; }
+  .contact-primary p { color: #C7C1B2; margin: 0; }
+  .contact-primary .btn-primary { align-self: flex-start; }
+  .contact-note { font-family: var(--font-mono); font-size: 0.75rem; color: #7E8AA6; }
+
+  .contact-secondary {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: clamp(1.75rem, 5vw, 2.25rem);
+  }
+
+  .field { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+  .field label { font-size: 0.8125rem; color: var(--ink-secondary); font-family: var(--font-mono); }
+  .field input, .field textarea {
+    font-family: var(--font-display);
+    font-size: 0.9375rem;
+    padding: 0.65rem 0.8rem;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .field textarea { resize: vertical; min-height: 90px; }
+  .email-line {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding-top: 1rem;
+    margin-top: 0.5rem;
+    border-top: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+  }
+  .email-line a { color: var(--accent); text-decoration: none; }
+  .email-line a:hover { text-decoration: underline; }
+
+  /* ---------- Footer ---------- */
+  footer { border-top: 1px solid var(--border); padding: 2.5rem 0; }
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+  .footer-tag { font-family: var(--font-mono); font-size: 0.8125rem; color: var(--muted); }
+  .footer-links { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+  .footer-links a { text-decoration: none; color: var(--ink-secondary); font-size: 0.875rem; }
+  .footer-links a:hover { color: var(--accent); }
+
+  /* ---------- Página de casos ---------- */
+  section[id] { scroll-margin-top: 76px; }
+
+  .nav-links a[aria-current="page"] { color: var(--ink); }
+
+  .page-hero { padding: clamp(3.5rem, 9vw, 6rem) 0 clamp(2.5rem, 6vw, 4rem); }
+  .page-hero h1 {
+    font-size: clamp(2.25rem, 5.5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.25rem;
+    max-width: 18ch;
+  }
+  .page-hero .lede {
+    font-size: clamp(1.05rem, 2vw, 1.2rem);
+    color: var(--ink-secondary);
+    max-width: 60ch;
+    margin: 0 0 2rem;
+  }
+
+  .area-nav { display: flex; flex-wrap: wrap; gap: 0.6rem; list-style: none; margin: 0; padding: 0; }
+  .area-nav a {
+    display: inline-flex;
+    gap: 0.5em;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    text-decoration: none;
+    color: var(--ink-secondary);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.45rem 0.95rem;
+    transition: border-color 0.2s ease, color 0.2s ease;
+  }
+  .area-nav a span { color: var(--accent); }
+  .area-nav a:hover { border-color: var(--accent); color: var(--ink); }
+
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-top: 2.75rem;
+  }
+  .hero-stats div { background: var(--bg-elevated); padding: 1.25rem 1.4rem; }
+  .hero-stats b {
+    display: block;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    margin-bottom: 0.3rem;
+  }
+  .hero-stats span { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5; color: var(--muted); display: block; }
+  @media (max-width: 760px) { .hero-stats { grid-template-columns: repeat(2, 1fr); } }
+
+  .section-head .section-lede { color: var(--ink-secondary); margin: 1rem 0 0; font-size: 1.05rem; }
+
+  .mini-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  .mini {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.75rem 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .mini .case-tag { align-self: flex-start; }
+  .mini h3 { font-size: 1.2rem; font-weight: 600; margin-bottom: 0.6rem; }
+  .mini p { color: var(--ink-secondary); font-size: 0.95rem; margin: 0 0 1.35rem; }
+  .mini .case-note { margin-top: auto; }
+
+  .case-flow .step.stat { flex-direction: column; gap: 0.2rem; }
+  .case-flow .step.stat b { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .case-flow .step.stat span { color: var(--ink); font-size: 0.95rem; }
+
+  .case-link {
+    display: inline-flex;
+    margin-top: 1.25rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .case-link:hover { text-decoration: underline; }
+
+  .cta-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+  .contact-primary .btn-ghost { color: var(--mark-fg); }
+  .contact-primary .btn-ghost:hover { color: var(--accent); }
+  .cta-final p:not(.eyebrow):not(.contact-note) { max-width: 60ch; }
+  .contact-primary .eyebrow { color: var(--accent); margin: 0; }
+  .section-head h2 { line-height: 1.15; }
+  @media (min-width: 800px) { .mini-grid.dos { grid-template-columns: repeat(2, 1fr); } }
+</style>
+</head>
+<body>
+
+<header id="site-header">
+  <nav class="nav">
+    <a class="brand" href="/">
+      <span class="mark" aria-hidden="true">&gt;</span>
+      <span class="wordmark">DIRECTOR<span class="ia"> IA</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#servicios">Servicios</a></li>
+      <li><a href="/casos/" aria-current="page">Casos reales</a></li>
+      <li><a href="/#sobre">Sobre mí</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/51959546590?text=Hola%2C%20vi%20los%20casos%20de%20Director%20IA%20y%20quiero%20conversar" target="_blank" rel="noopener">
+      WhatsApp
+    </a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow">&gt; casos reales</p>
+      <h1>Lo que ya funciona. No lo que podría funcionar.</h1>
+      <p class="lede">17 sistemas construidos y corriendo: en mi propio negocio, para clientes y como herramientas de uso diario. Están ordenados por el problema que resuelven. Los nombres de los clientes se quedan fuera; los números, no.</p>
+      <ul class="area-nav" aria-label="Áreas">
+        <li><a href="#licitaciones"><span>01</span> Licitaciones del Estado</a></li>
+        <li><a href="#ventas"><span>02</span> Ventas y atención</a></li>
+        <li><a href="#marketing"><span>03</span> Marketing con IA</a></li>
+        <li><a href="#web"><span>04</span> Web y visibilidad</a></li>
+        <li><a href="#laboratorio"><span>05</span> Laboratorio</a></li>
+      </ul>
+      <div class="hero-stats">
+        <div><b>404&nbsp;586</b><span>contrataciones del Estado detrás de cada informe</span></div>
+        <div><b>907 → 1</b><span>convocatorias revisadas → una para postular</span></div>
+        <div><b>98–99</b><span>Lighthouse en celular de una web para pyme</span></div>
+        <div><b>6</b><span>especialistas de IA en la agencia de marketing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 · Licitaciones -->
+  <section id="licitaciones">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">&gt; 01 · licitaciones del estado</p>
+        <h2>Venderle al Estado con la data del mercado en la mano</h2>
+        <p class="section-lede">Presentarse a una licitación es leer cientos de convocatorias y bases de cien páginas. Estos sistemas hacen la lectura; la empresa decide.</p>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">En producción</span>
+          <h3>Del PDF de las bases al informe de estrategia</h3>
+          <p>Entra el código del procedimiento del SEACE, o el PDF de las bases, y sale un informe de 11 secciones: requisitos, factores de evaluación, qué bonificaciones aplican y cuáles no, riesgos de las bases y a qué precio conviene ofertar. Cada base se cruza con 404&nbsp;586 contrataciones reales del Estado para saber a qué porcentaje del valor referencial se adjudica de verdad en procedimientos comparables.</p>
+          <p>Encuentra lo que las bases esconden: artículos mal citados, anexos que se exigen y no existen, plazos que se contradicen dentro del mismo documento. La revisión de un especialista baja de 4-6 horas a 30-45 minutos por informe.</p>
+          <div class="case-note">&gt; probado contra procedimientos reales: una obra de S/&nbsp;2,6&nbsp;M y una consultoría de obra de S/&nbsp;1,73&nbsp;M</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> Entra el código del SEACE o el PDF de las bases</div>
+          <div class="step"><b>02</b> Cruza requisitos y precios con la data real del mercado</div>
+          <div class="step"><b>03</b> Devuelve el informe de 11 secciones, listo para decidir</div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">En producción</span>
+          <h3>Radar de convocatorias: lo que te conviene, antes de las 7:00</h3>
+          <p>Cada mañana, antes de las siete, cada empresa suscrita recibe por WhatsApp las convocatorias nuevas desde su último resumen, comparadas con su perfil. Cada una llega con un veredicto, POSTULAR, EVALUAR o DESCARTAR, y el porqué.</p>
+          <p>La primera corrida con datos reales revisó 907 convocatorias de siete días. Un filtro sin costo descartó 895 antes de gastar un sol en IA; de las 12 que quedaron, una salió para POSTULAR, con un calce de 78 sobre 100.</p>
+          <div class="case-note">&gt; fuente oficial de contrataciones abiertas (OCDS) · llega con 3-4 días de rezago, y el radar lo mide y lo dice en cada corrida</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> Lee las convocatorias nuevas en la fuente oficial del Estado</div>
+          <div class="step"><b>02</b> Descarta gratis lo que no calza y califica el resto con IA</div>
+          <div class="step"><b>03</b> Llega el resumen por WhatsApp: postular, evaluar o descartar</div>
+        </div>
+      </div>
+
+      <div class="mini-grid">
+        <article class="mini reveal">
+          <span class="case-tag">Edición mensual</span>
+          <h3>Observatorio de entidades compradoras</h3>
+          <p>Un tablero por entidad pública: su plan de compras 2026 ítem por ítem (14&nbsp;543 ítems), 1&nbsp;121 convocatorias de 39 entidades con enlace a sus bases y 30&nbsp;105 adjudicaciones 2023-2026 con ganador, valor referencial y baja. Todo se descarga en CSV para Excel.</p>
+          <div class="case-note">&gt; para saber qué va a comprar una entidad antes de que lo convoque</div>
+        </article>
+        <article class="mini reveal">
+          <span class="case-tag">Cada día, 7:30</span>
+          <h3>Prospección de constructoras</h3>
+          <p>Cada mañana sale un lote de diez empresas de obra para contactar, elegidas cruzando quién compite y quién gana en el SEACE. Lo ganado en consorcio cuenta como victoria: contarlo como derrota invertía el ranking y ponía al final a quien más gana.</p>
+          <div class="case-note">&gt; el envío es manual a propósito: la IA elige, la persona escribe</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · Ventas y atención -->
+  <section id="ventas">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">&gt; 02 · ventas y atención</p>
+        <h2>Nadie se queda sin respuesta</h2>
+        <p class="section-lede">El cliente que escribe a las once de la noche le compra a quien le contesta primero.</p>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">Funcionando</span>
+          <h3>Clara: el agente de WhatsApp de mi propio negocio</h3>
+          <p>Doctor Limpieza limpia colchones, muebles y tapices en Chiclayo. Clara atiende su WhatsApp sobre la API oficial de Meta: responde en segundos, mira la foto del mueble, escucha las notas de voz y cotiza con el catálogo real. Cada conversación deja la ficha del cliente en el CRM y un seguimiento para quien cotizó y no volvió a escribir.</p>
+          <p>Cuando hace falta una persona, me avisa por Telegram con lo que dijo el cliente y lo que se le respondió. Y lo que contesto yo queda marcado como humano: el seguimiento automático no le escribe a un cliente que ya estoy atendiendo.</p>
+          <div class="case-note">&gt; API oficial de WhatsApp + n8n + Claude · audios transcritos con Whisper</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> El cliente escribe, manda una foto o un audio</div>
+          <div class="step"><b>02</b> Clara entiende, cotiza con el catálogo y registra la ficha</div>
+          <div class="step"><b>03</b> Si hace falta una persona, llega el aviso con todo el contexto</div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">Uso diario</span>
+          <h3>Armando: un asistente propio, dentro de un chat</h3>
+          <p>Mi asistente personal vive en un chat de Telegram y corre en mi propia máquina, no en la nube de nadie. Le hablo por voz o por texto: gestiona el calendario, busca en el correo, redacta borradores, consulta mis notas de trabajo y me manda el resumen del día a las siete de la mañana. Lo mismo se monta dentro de una empresa, con sus datos, sin que salgan a internet.</p>
+          <p>Redacta correos, pero tiene prohibido enviarlos. Un agente que se equivoca enviando no tiene vuelta atrás, así que esa decisión sigue siendo de quien lee.</p>
+          <div class="case-note">&gt; modelo corriendo en local · voz, calendario y correo conectados</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> Le hablas por voz o texto, como a cualquier contacto</div>
+          <div class="step"><b>02</b> Entiende, consulta tus sistemas y ejecuta</div>
+          <div class="step"><b>03</b> Responde hablando, y arranca solo cada mañana</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · Marketing con IA -->
+  <section id="marketing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">&gt; 03 · marketing con ia</p>
+        <h2>Lo que cuesta un cliente, no un clic</h2>
+        <p class="section-lede">Pauta, contenido y medición conectados. La métrica que importa es cuánto cuesta un servicio cobrado.</p>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">Nuevo · diciembre 2026</span>
+          <h3>Una agencia de marketing de seis especialistas de IA</h3>
+          <p>Estratega, copywriter, diseñador gráfico, editor de video, trafficker de Meta y analista. Cada uno lee primero el expediente del cliente: su catálogo, sus precios, sus márgenes y lo que ya se probó en pauta. Un director de cuentas reparte el encargo, revisa lo que vuelve y arma el paquete para aprobar. El trafficker deja las campañas en borrador y no tiene el botón de publicar: nada gasta un sol sin el OK del dueño.</p>
+          <p>Su primer encargo fue cerrar la campaña de diciembre de mi propio negocio. Encontró lo que nadie había notado: una campaña que se daba por activa llevaba 20 días sin salir, cortada el 1 de diciembre por un pago pendiente. Gastó S/&nbsp;258, no los S/&nbsp;800 previstos, y trajo 107 conversaciones a S/&nbsp;2,42.</p>
+          <div class="case-note">&gt; seis subagentes de Claude · Meta Ads por conector oficial, solo lectura y borradores</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> El director de cuentas recibe el encargo y lo reparte</div>
+          <div class="step"><b>02</b> Cada especialista produce con los datos reales del cliente</div>
+          <div class="step"><b>03</b> Llega un paquete para aprobar: nada se publica sin OK</div>
+        </div>
+      </div>
+
+      <div class="mini-grid dos">
+        <article class="mini reveal">
+          <span class="case-tag">Agosto y diciembre</span>
+          <h3>Campañas de Meta que terminan en WhatsApp</h3>
+          <p>Agosto: 106 conversaciones a S/&nbsp;2,20 cada una, con un CTR de 6,32&nbsp;%. Diciembre: 107 a S/&nbsp;2,42. Las leo por la API de Meta y separo las conversaciones que pasan del saludo, que es donde está el cliente que paga.</p>
+          <div class="case-note">&gt; anuncios de clic a WhatsApp · medidos por conversación, no por clic</div>
+        </article>
+        <article class="mini reveal">
+          <span class="case-tag">Automático</span>
+          <h3>Del video del celular al Reel publicado</h3>
+          <p>Grabo, se lo paso al asistente por Telegram y vuelve armado: Whisper transcribe, un modelo local escribe el texto y ffmpeg monta el video con la GPU en 3-4 segundos. Publicar es un botón.</p>
+          <div class="case-note">&gt; la persona aprueba, la máquina hace el resto</div>
+        </article>
+        <article class="mini reveal">
+          <span class="case-tag">Cada 10 minutos</span>
+          <h3>Comentarios que no se quedan sin respuesta</h3>
+          <p>La página de mi negocio tenía consultas de precio sin responder desde hacía meses. Ahora un flujo las lee cada 10 minutos: «precio» o «info» se responde solo y lleva al WhatsApp; una queja o una pregunta concreta me llega con una respuesta sugerida para aprobar.</p>
+          <div class="case-note">&gt; probado con 126 comentarios reales antes de encenderlo</div>
+        </article>
+        <article class="mini reveal">
+          <span class="case-tag">Ventas</span>
+          <h3>Propuestas en video, una por cliente</h3>
+          <p>Para cada prospecto, un video corto con su propio negocio en pantalla: el problema que tiene y cómo quedaría resuelto. Se genera con código, así que cambiar de cliente es cambiar los datos, no volver a editar.</p>
+          <div class="case-note">&gt; Remotion + voz propia · una plantilla por rubro</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · Web y visibilidad -->
+  <section id="web">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">&gt; 04 · web y visibilidad</p>
+        <h2>Que te encuentren Google y las IA</h2>
+        <p class="section-lede">Una web lenta pierde al cliente antes de que vea el precio. Una que las IA no pueden leer no aparece cuando alguien les pregunta.</p>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">En el aire</span>
+          <h3>Una web de pyme que carga en 2 segundos en 4G</h3>
+          <p>Rehice doctorlimpieza.pe con Astro. La web anterior tardaba 6,1 segundos en cargar en un celular con 4G y sacaba 70 de rendimiento en Lighthouse. La nueva carga en 1,9-2,1 segundos y saca 98-99 en tres corridas, con el píxel de Meta incluido, y 100 en accesibilidad.</p>
+          <p>Sale como HTML ya armado: Google y los modelos de IA la leen sin ejecutar JavaScript. Y se publica en Cloudflare Pages, así que el hosting cuesta S/&nbsp;0 al mes.</p>
+          <a class="case-link" href="https://doctorlimpieza.pe/" target="_blank" rel="noopener">&gt; ver doctorlimpieza.pe →</a>
+        </div>
+        <div class="case-flow">
+          <div class="step stat"><b>Antes</b><span>6,1 s de carga · 70 de rendimiento · 649 KB</span></div>
+          <div class="step stat"><b>Ahora</b><span>1,9-2,1 s · 98-99 de rendimiento · 380 KB</span></div>
+          <div class="step stat"><b>Hosting</b><span>S/ 0 al mes en Cloudflare Pages</span></div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">Medido</span>
+          <h3>Una web preparada para que la lean las IA</h3>
+          <p>ChatGPT, Claude y Perplexity ya recomiendan negocios. Para que te citen, la web tiene que decir quién eres en datos estructurados, dejarse leer sin JavaScript y ofrecer una versión en Markdown para agentes. Esta misma página la tiene.</p>
+          <p>directoria.pe pasó de 50 a 96 sobre 100 en una sola sesión; doctorlimpieza.pe está en 93. Lo mido antes y después con un escáner propio de preparación para agentes.</p>
+          <div class="case-note">&gt; datos estructurados · HTML legible sin JavaScript · versión en Markdown</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> Datos estructurados: quién eres, qué vendes y dónde</div>
+          <div class="step"><b>02</b> HTML que se lee sin JavaScript y versión en Markdown</div>
+          <div class="step"><b>03</b> Medición antes y después, con nota sobre 100</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · Laboratorio -->
+  <section id="laboratorio">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">&gt; 05 · laboratorio</p>
+        <h2>Lo que construyo para mí antes de venderlo</h2>
+        <p class="section-lede">Casi todo lo de arriba empezó aquí: primero lo uso yo, y cuando aguanta el día a día lo llevo a un cliente.</p>
+      </div>
+
+      <div class="case reveal">
+        <div>
+          <span class="case-tag">En producción</span>
+          <h3>Puente Live: dos idiomas, una sola conversación</h3>
+          <p>Traductor de voz en tiempo real. Cada persona usa su propio celular y sus audífonos: habla en su idioma y escucha al otro en el suyo. Se entra con un código de cuatro letras y no hay ninguna app que instalar. Probado en una conversación real español ↔ turco, fluida en ambas direcciones.</p>
+          <p>Va camino a kits de alquiler para hoteles y operadores de eventos: el establecimiento entrega los equipos a sus huéspedes, con sus propios códigos de acceso y por el tiempo que dure la estadía. Si manejas un hotel o produces eventos, esa es la conversación que quiero tener.</p>
+          <div class="case-note">&gt; salas por WebSocket + traducción con IA · se instala desde el navegador, sin tienda de apps</div>
+        </div>
+        <div class="case-flow">
+          <div class="step"><b>01</b> Cada persona entra a la sala con un código de 4 letras</div>
+          <div class="step"><b>02</b> Habla normal: su celular reconoce la voz y la envía</div>
+          <div class="step"><b>03</b> El otro la escucha en su idioma, en voz alta</div>
+        </div>
+      </div>
+
+      <div class="mini-grid">
+        <article class="mini reveal">
+          <span class="case-tag">Base de todo</span>
+          <h3>Un segundo cerebro en texto plano</h3>
+          <p>Todo mi conocimiento de trabajo vive en archivos Markdown con historial en git: clientes, decisiones, procedimientos. Dos agentes de IA de distintos proveedores trabajan sobre él con reglas de turno, y ninguno pisa el trabajo del otro. Es la memoria que leen los agentes de esta página.</p>
+          <div class="case-note">&gt; sin bases propietarias: se lee hasta con el Bloc de notas</div>
+        </article>
+        <article class="mini reveal">
+          <span class="case-tag">Tareas largas</span>
+          <h3>Equipos de IA que se revisan entre sí</h3>
+          <p>Para el trabajo largo, un modelo piensa el plan, otro lo ejecuta y un tercero lo revisa antes de entregar. El error que se caza en la revisión cuesta minutos; el que llega al cliente cuesta la relación.</p>
+          <div class="case-note">&gt; modelos de distintos proveedores: no comparten los mismos puntos ciegos</div>
+        </article>
+        <article class="mini reveal">
+          <span class="case-tag">Privado</span>
+          <h3>IA en local, sin mandar nada a la nube</h3>
+          <p>Transcripción, voz en español, música original sin problemas de derechos y animación de fotos, corriendo en una GPU propia. Sirve cuando el material es privado o los datos del cliente no pueden salir de la empresa.</p>
+          <div class="case-note">&gt; Whisper y modelos abiertos de voz y música en una GPU de 16 GB</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="wrap">
+      <div class="contact-primary cta-final reveal">
+        <p class="eyebrow">&gt; siguiente paso</p>
+        <h3>¿Cuál de estos necesita tu negocio?</h3>
+        <p>Cuéntame qué te quita tiempo o clientes. En una conversación te digo si se automatiza y por dónde empezar.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="https://wa.me/51959546590?text=Hola%2C%20vi%20los%20casos%20de%20Director%20IA%20y%20quiero%20conversar" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-ghost" href="/">Volver al inicio</a>
+        </div>
+        <p class="contact-note">&gt; respuesta directa, sin intermediarios · <a href="mailto:contacto@directoria.pe" style="color:inherit">contacto@directoria.pe</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <p class="footer-tag">Directoria.pe · IA práctica, resultados reales.</p>
+    <ul class="footer-links">
+      <li><a href="https://www.linkedin.com/in/directoria/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.linkedin.com/company/director-ia/" target="_blank" rel="noopener">Director IA en LinkedIn</a></li>
+      <li><a href="mailto:contacto@directoria.pe">Correo</a></li>
+    </ul>
+    <p class="footer-tag" id="year"></p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = '© ' + new Date().getFullYear() + ' Director IA · Directoria.pe';
+
+  var header = document.getElementById('site-header');
+  window.addEventListener('scroll', function () {
+    header.classList.toggle('scrolled', window.scrollY > 8);
+  });
+
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+</script>
+
+</body>
+</html>

@@ -65,6 +65,14 @@ internet.
 Redacta correos, pero tiene prohibido enviarlos. Un agente que se equivoca enviando no
 tiene vuelta atrás.
 
+### Los 17 casos
+
+Son tres de 17 sistemas funcionando: radar de licitaciones por WhatsApp, observatorio de
+entidades compradoras, agente de ventas en WhatsApp, agencia de marketing con seis
+especialistas de IA, webs para pymes que cargan en 2 segundos, entre otros. Todos, con
+sus números: https://www.directoria.pe/casos/ (versión Markdown:
+https://www.directoria.pe/casos/index.md).
+
 ## Quién dirige esto
 
 **Tito Castro Rodríguez**, fundador de Director IA. Ingeniería en Computación e
