@@ -547,6 +547,75 @@
   }
   .casos-mas p { color: var(--ink-secondary); margin: 0; max-width: 62ch; font-size: 0.95rem; }
 
+  .section-head .section-lede { color: var(--ink-secondary); margin: 1rem 0 0; font-size: 1.05rem; }
+  .section-head h2 { line-height: 1.15; }
+
+  /* ---------- Cifras del hero ---------- */
+  .hero-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    text-decoration: none;
+    transition: border-color 0.2s ease;
+  }
+  .hero-stats:hover { border-color: var(--accent); }
+  .hero .hero-stats { margin-top: clamp(2.5rem, 6vw, 3.5rem); }
+  .hero-stats div { background: var(--bg-elevated); padding: 1.25rem 1.4rem; }
+  .hero-stats b {
+    display: block;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    margin-bottom: 0.3rem;
+  }
+  .hero-stats span { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5; color: var(--muted); display: block; }
+  @media (max-width: 760px) { .hero-stats { grid-template-columns: repeat(2, 1fr); } }
+
+  /* ---------- Mapa de casos ---------- */
+  .area-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  @media (max-width: 980px) { .area-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 640px) { .area-grid { grid-template-columns: 1fr; } }
+  .area-card {
+    background: var(--bg);
+    padding: 1.75rem;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    transition: background 0.2s ease;
+  }
+  .area-card:hover { background: var(--bg-elevated); }
+  .area-card code {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+  }
+  .area-card h3 { font-size: 1.15rem; font-weight: 600; margin-bottom: 0.75rem; }
+  .area-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.45rem; }
+  .area-card li { color: var(--ink-secondary); font-size: 0.925rem; line-height: 1.45; padding-left: 1rem; position: relative; }
+  .area-card li::before { content: "›"; position: absolute; left: 0; color: var(--accent); }
+  .area-card p { color: var(--ink-secondary); font-size: 0.925rem; margin: 0; }
+  .area-card-cta { background: var(--bg-elevated); justify-content: center; }
+  .area-card-cta h3 { color: var(--accent); font-size: 1.35rem; }
+  .area-card-cta:hover { background: color-mix(in srgb, var(--accent) 12%, var(--bg-elevated)); }
+
+  .eyebrow.destacados { margin: clamp(2.5rem, 6vw, 3.5rem) 0 1.25rem; }
+
   /* ---------- About ---------- */
   .about { display: grid; gap: 2.5rem; grid-template-columns: 1fr; }
   @media (min-width: 800px) { .about { grid-template-columns: 1fr 1.3fr; } }
@@ -641,7 +710,7 @@
     </a>
     <ul class="nav-links">
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#casos">Casos reales</a></li>
+      <li><a href="/casos/">Casos reales</a></li>
       <li><a href="#sobre">Sobre mí</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
@@ -662,22 +731,30 @@
           <p class="lede"><strong>Directoria</strong> es el sitio de Director IA. Diseño agentes de IA, automatizaciones y chatbots que ponen en marcha hoy lo que tu negocio va a necesitar mañana.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://wa.me/51959546590?text=Hola%2C%20quiero%20conversar%20sobre%20automatizaci%C3%B3n%20con%20Director%20IA" target="_blank" rel="noopener">Hablar por WhatsApp</a>
-            <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+            <a class="btn btn-ghost" href="/casos/">Ver los 17 casos</a>
           </div>
         </div>
-        <div class="terminal" role="img" aria-label="Simulación de terminal desplegando un flujo de automatización">
+        <div class="terminal" role="img" aria-label="Terminal que lista sistemas de IA funcionando: radar de licitaciones, agente de WhatsApp, agencia de marketing y webs para pymes">
           <div class="terminal-bar">
             <span></span><span></span><span></span>
             <span class="label">director-ia — bash</span>
           </div>
           <div class="terminal-body">
-            <span class="prompt">$</span> director-ia deploy --flujo="calificación de leads"<br>
-            <span class="out">&gt; agente conectado a WhatsApp Business</span>
-            <span class="out">&gt; agente conectado a CRM</span>
-            <span class="out ok">&gt; flujo activo ✓ 24/7</span><span class="cursor" aria-hidden="true"></span>
+            <span class="prompt">$</span> director-ia casos --funcionando<br>
+            <span class="out">&gt; radar de licitaciones · antes de las 7:00</span>
+            <span class="out">&gt; agente de WhatsApp · cotiza 24/7</span>
+            <span class="out">&gt; agencia de marketing · 6 especialistas IA</span>
+            <span class="out">&gt; web para pyme · 98-99 en Lighthouse</span>
+            <span class="out ok">&gt; 17 sistemas en marcha ✓</span><span class="cursor" aria-hidden="true"></span>
           </div>
         </div>
       </div>
+      <a class="hero-stats" href="/casos/" aria-label="Ver los 17 casos con sus números">
+        <div><b>17</b><span>sistemas de IA funcionando</span></div>
+        <div><b>404&nbsp;586</b><span>contrataciones del Estado detrás de cada informe</span></div>
+        <div><b>S/&nbsp;2,20</b><span>por conversación de WhatsApp desde Meta Ads</span></div>
+        <div><b>98–99</b><span>Lighthouse en celular de una web para pyme</span></div>
+      </a>
     </div>
   </section>
 
@@ -716,8 +793,64 @@
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">&gt; casos reales</p>
-        <h2>Tres sistemas funcionando, no tres ideas</h2>
+        <h2>17 sistemas funcionando, no 17 ideas</h2>
+        <p class="section-lede">Construidos y corriendo: en mi propio negocio, para clientes y como herramientas de uso diario. Sin nombres de clientes; con sus números.</p>
       </div>
+
+      <div class="area-grid reveal">
+        <a class="area-card" href="/casos/#licitaciones">
+          <code>01 · licitaciones del estado</code>
+          <h3>Venderle al Estado con data</h3>
+          <ul>
+            <li>Informe de bases en 30-45 minutos</li>
+            <li>Radar de convocatorias por WhatsApp</li>
+            <li>Observatorio de entidades compradoras</li>
+            <li>Prospección diaria de constructoras</li>
+          </ul>
+        </a>
+        <a class="area-card" href="/casos/#ventas">
+          <code>02 · ventas y atención</code>
+          <h3>Nadie se queda sin respuesta</h3>
+          <ul>
+            <li>Clara: agente de WhatsApp que ve fotos, escucha audios y cotiza</li>
+            <li>Armando: asistente personal en Telegram</li>
+          </ul>
+        </a>
+        <a class="area-card" href="/casos/#marketing">
+          <code>03 · marketing con ia</code>
+          <h3>Lo que cuesta un cliente</h3>
+          <ul>
+            <li>Agencia de marketing con 6 especialistas de IA</li>
+            <li>Campañas de Meta a S/&nbsp;2,20 por conversación</li>
+            <li>Reels automáticos y comentarios que se responden solos</li>
+            <li>Propuestas en video, una por cliente</li>
+          </ul>
+        </a>
+        <a class="area-card" href="/casos/#web">
+          <code>04 · web y visibilidad</code>
+          <h3>Que te encuentren Google y las IA</h3>
+          <ul>
+            <li>Web de pyme: de 6,1 s a 2 s y 98-99 en Lighthouse</li>
+            <li>Preparación para IA: de 50 a 96 sobre 100</li>
+          </ul>
+        </a>
+        <a class="area-card" href="/casos/#laboratorio">
+          <code>05 · laboratorio</code>
+          <h3>Lo que uso yo antes de venderlo</h3>
+          <ul>
+            <li>Puente Live: traductor de voz en tiempo real</li>
+            <li>Segundo cerebro y equipos de IA que se revisan</li>
+            <li>IA en local, sin mandar nada a la nube</li>
+          </ul>
+        </a>
+        <a class="area-card area-card-cta" href="/casos/">
+          <code>&gt; los 17, con sus números</code>
+          <h3>Ver todos los casos →</h3>
+          <p>Qué hace cada sistema, cómo funciona y qué resultado dio.</p>
+        </a>
+      </div>
+
+      <p class="eyebrow destacados">&gt; tres de cerca</p>
 
       <div class="case reveal">
         <div>
@@ -765,7 +898,7 @@
       </div>
 
       <div class="casos-mas reveal">
-        <p>Son tres de 17. También: radar de licitaciones por WhatsApp, un agente de ventas en WhatsApp, una agencia de marketing con seis especialistas de IA y webs que cargan en 2 segundos.</p>
+        <p>Esos son tres de los 17. Los demás, con sus números y cómo funcionan, están en una sola página.</p>
         <a class="btn btn-ghost" href="/casos/">Ver los 17 casos →</a>
       </div>
     </div>

@@ -28,7 +28,22 @@ con n8n y corre sin ti desde entonces.
 software de caja, lo construyo con código: Python, IA y las herramientas que tu equipo
 ya usa todos los días.
 
-## Tres sistemas funcionando, no tres ideas
+## 17 sistemas funcionando, no 17 ideas
+
+Construidos y corriendo, por área. Detalle y números de cada uno:
+https://www.directoria.pe/casos/
+
+- **Licitaciones del Estado:** informe de bases en 30-45 minutos, radar de convocatorias
+  por WhatsApp, observatorio de entidades compradoras, prospección diaria de constructoras.
+- **Ventas y atención:** Clara, agente de WhatsApp que ve fotos, escucha audios y cotiza;
+  Armando, asistente personal en Telegram.
+- **Marketing con IA:** agencia con 6 especialistas de IA, campañas de Meta a S/ 2,20 por
+  conversación, Reels automáticos, comentarios que se responden solos, propuestas en video.
+- **Web y visibilidad:** web de pyme de 6,1 s a 2 s y 98-99 en Lighthouse; preparación para
+  IA de 50 a 96 sobre 100.
+- **Laboratorio:** Puente Live, segundo cerebro, equipos de IA que se revisan, IA en local.
+
+Tres de cerca:
 
 ### Licitaciones públicas: del PDF al informe de estrategia — *en producción*
 
